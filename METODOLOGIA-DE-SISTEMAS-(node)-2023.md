@@ -16,4 +16,34 @@ Vamos a continuar con Node -> ahora comenzamos con algo de código y terminal
 * Función flecha con template String
 * Utilizamos el setTimeOut y hacemos pruebas en ejecución
 -------------------------------------------------------------------------------------------------------
-`CLASE 4: `
+`CLASE 4: Profundizamos la teoría en Node`
+* Aclarando teorías
+* EventLoop -> bucle de elementos Parte 1 y 2
+-------------------------------------------------------------------------------------------------------
+`CLASE 5: Ejecutamos viendo la asincronía de Node`
+* Explicación utilizando el archivo monohilo.js
+* Creamos un setInterval iterado como un ciclo for
+* Creamos un error
+* Ejecutamos para aclarar conceptos
+-------------------------------------------------------------------------------------------------------
+`CLASE 6: Variables de Entorno`
+* Configurar variables de entorno
+* Pruebas para aclarar conceptos
+* Buenas prácticas en Node
+-------------------------------------------------------------------------------------------------------
+`CLASE 7: Herramientas de desarrollo y producción`
+Hoy vamos a avanzar en lo que son las herramientas que podemos usar en el desarrollo y en producción
+* Nodemon -> herramienta para el desarrollo
+* Problemas con Window -> ejecución de nodemon
+* PM2 -> herramienta para producción
+* Ejecución de PM2
+-------------------------------------------------------------------------------------------------------
+`CLASE 8: callbacks -> Cómo gestionar algo asíncrono`
+Comenzamos creando una nueva carpeta 02-Fundementos_node
+ y dentro creamos la carpeta async, luego el archivo -> callback.js
+
+* Comencemos creando carpeta, archivo y código
+* Creamos asincronía con el setTimeout
+* Generamos un callback
+* Hacemos cambios hacía un algoritmo más complejo
+* Últimas pruebas -> aclaramos conceptos, variables compartidas y error
