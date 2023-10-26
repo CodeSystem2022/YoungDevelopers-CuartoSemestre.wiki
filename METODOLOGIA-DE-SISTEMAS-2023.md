@@ -32,3 +32,82 @@ Continuamos con el proyecto del semestre anterior.
   * Parte 2 -> Creamos el objeto Logger
   * Parte 3 -> Configuración básica del main
   * Parte 4 -> Ejecución y limpieza de consola
+-------------------------------------------------------------------------------------------------------
+`CLASE 5: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 4`
+* Orientación hacía la buena configuración
+* Aplicación en las teorías
+* Teoría y menú
+* Comenzamos con el Método ejecutarOpciones
+  * Parte 1 -> listarEstudiantes
+  * Parte 2 -> buscarEstudiantePorId y agregarEstudiante
+  * Parte 3 -> modificarEstudiante
+  * Parte 4 -> eliminarEstudiante y salir
+* Ejecutamos y hacemos todas las pruebas
+-------------------------------------------------------------------------------------------------------
+`CLASE 6: Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01`
+Hoy comenzamos con un nuevo proyecto utilizando las tecnologías de SpringBoot y Swing
+* Comenzamos presentando el brief del proyecto
+* Configuración y descarga del proyecto
+* Abrimos el proyecto y configuramos
+  * Parte 1 -> Abrir proyecto
+  * Parte 2 -> log-back.xml y commit
+  * Parte 3 -> Conexión a la base de datos => Parte 1 y 2
+-------------------------------------------------------------------------------------------------------
+`CLASE 7: Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 02`
+Continuamos con el proyecto de Tienda de libros
+* Clase entidad Libro
+* Creación de la tabla libro en la base de datos
+* Capa de Datos -> JpaRepository
+* Capa de Servicio -> Esto es de buenas prácticas
+  * Parte 1 -> Interface ILibroServicio
+  * Parte 2 -> Clase LibroServicio => implementación
+* Capa de Presentación -> Swing
+* Constructor para la inyección de dependencias de Spring
+-------------------------------------------------------------------------------------------------------
+`CLASE 8: Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03`
+Continuamos avanzando con este proyecto en Java, con SpringBoot y Swing
+* Continuamos con el constructor y el método iniciarForma()
+* Terminando con el main
+  * Parte 1
+  * Parte 2
+* Avanzamos con swing y la tabla -> JTable
+  * Parte 1
+  * Parte 2
+  * Parte 3
+  * Parte 4
+-------------------------------------------------------------------------------------------------------
+`CLASE 9: Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 04`
+Falta muy poco para terminar este proyecto, hoy avanzamos un poco más
+* Armando la gráfica con Swing -> JLabel y JTextField
+* Agregando los botones
+  * Parte 1 -> Botón agregar
+  * Parte 2 -> Botones para modificar, eliminar y damos forma visual
+
+* Acción del botón Agregar -> Agregar libro con Swing
+  * Parte 1
+  * Parte 2
+  * Parte 3
+-------------------------------------------------------------------------------------------------------
+`CLASE 10: Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05`
+Hoy terminamos el proyecto de Tienda de Libros -> Modificar Libro carga de registros en las cajas de texto
+* Comenzamos a trabajar con el botón -> Modificar
+  * Parte 1 -> Acción al seleccionar la tabla
+  * Parte 2 -> Creamos el campo para el idLibro
+  * Parte 3 -> Continuamos con la carga del libro seleccionado
+  * Parte 4 -> Acción con el botón Modificar
+
+  * Parte 5 -> Terminando con el botón Modificar
+
+* Eliminar Libro -> Botón eliminar
+* Pruebas con la aplicación terminada
+  * Parte 1 -> Pruebas y sugerencias de configuración
+  * Parte 2 -> Desactivamos la edición desde la tabla
+  * Parte 3 -> Desactivar la selección múltiple de registros en la tabla
+-------------------------------------------------------------------------------------------------------
+`CLASE 11: Proyecto Matías Carballo Parte 1`
+* Introducción y presentación del proyecto
+* Explicación del archivo porm.xml
+* Explicación del archivo application.yml con variables de entorno
+* Explicación Patrones de Diseño utilizados
+
+* Explicación del Repository
