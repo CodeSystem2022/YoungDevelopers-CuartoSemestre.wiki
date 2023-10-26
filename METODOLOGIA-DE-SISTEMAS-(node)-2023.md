@@ -47,3 +47,25 @@ Comenzamos creando una nueva carpeta 02-Fundementos_node
 * Generamos un callback
 * Hacemos cambios hacía un algoritmo más complejo
 * Últimas pruebas -> aclaramos conceptos, variables compartidas y error
+-------------------------------------------------------------------------------------------------------
+`CLASE 9: Callback Hell -> factorizar o sufrir`
+* Introducción al callback hell -> ir al infierno
+* Presentamos un callback hell real
+* Ahora veremos -> Como solucionar un callback hell
+  * Parte 1 -> Creamos una nueva función
+  * Parte 2 -> Acudimos a la recursividad
+  * Parte 3 -> llamamos a la función y hacemos la prueba
+-------------------------------------------------------------------------------------------------------
+`CLASE 10: Promises -> resolve reject`
+* Introducción a las promesas -> al final estará el video del canal HolaMundo
+* Aplicando Promise en la función hola -> debajo pongo el enlace a ES6
+* Aplicando Promise en la función adios
+* Aplicando Promise en la función hablar
+
+* Utilizamos reject con el .catch
+-------------------------------------------------------------------------------------------------------
+`CLASE 11: async await`
+* Introducción con la teoría de async/await
+* Creamos el archivo -> asyncAwait.js y comenzamos a trabajar aplicando teoría
+* Vamos avanzando en las pruebas de asincronía
+*  Definimos los resultados con async/await
