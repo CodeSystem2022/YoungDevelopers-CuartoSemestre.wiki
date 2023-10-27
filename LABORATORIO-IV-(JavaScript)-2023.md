@@ -2,6 +2,7 @@
 -----------------------------------------------------------------------------------------------------
 JavaScript es un lenguaje de programación de alto nivel, interpretado y orientado a objetos, utilizado principalmente en el desarrollo web, pensado para agregar potencial de interacción y dinamismo a las páginas web.
 Es compatible con todos los navegadores modernos y se ejecuta del lado del cliente, lo que significa que se ejecuta en el navegador web del usuario final. Se utiliza en el desarrollo web, aplicaciones de servidor  y desarrollo de aplicaciones móviles y de escritorio.
+
 `CLASE 1: E-commerce Básico Parte 01`
 * Comenzamos con el proyecto
 * Cargamos el código html y js
