@@ -45,9 +45,59 @@ EL STACK ES -> PERN => PostgreSQL, Express, Node, React
 * Creación del servidor de express
 * Lanzamiento del servidor -> Parte 1 y 2
 * Añadiendo cosas al servidor -> Parte 1, 2 y 3
-
-
-
+-------------------------------------------------------------------------------------------------------
+`CLASE 6: Proyecto con stack pern por Daniel Guerrero -> Parte 2`
+* Conexión con la base de datos
+* Comenzamos con la conexión de crearTareas -> 
+  * Parte -> 1 Aseguramos que lo que viene del front o el cliente funcione...
+  * Parte -> 2 Se crea la base de datos y la tabla => se configura el archivo db.js
+  * Parte -> 3 Pruebas y manejo de errores
+  * Parte -> 4 Utilización de Returning => para que devuelva una respuesta
+* Método para listarTareas -> en plural
+* Método para obtener tarea -> listarTarea => ahora en singular
+* Método eliminarTarea
+* Método actualizarTarea
+-------------------------------------------------------------------------------------------------------
+`CLASE 7: Proyecto con stack pern por Daniel Guerrero -> Parte 3`
+* Registro -> Archivo auth.routes.js => signup
+  * Parte 1 -> Configurando signup
+  * Parte 2 -> Probando y testeando
+  * Parte 3 -> Reparando errores
+* Utilización de bcrypt para proteger el password
+Instalar -> npm i bcrypt
+* Creación del token -> conectando con el frontend
+* Cookies -> Guardar el token en una cookie
+* Creación de un middleware -> auth.middleware.js
+-------------------------------------------------------------------------------------------------------
+`CLASE 8: Proyecto con stack pern por Daniel Guerrero -> Parte 4`
+* Inicio de sesión -> signin
+* Cierre de sesión -> signout
+* Relacionamos las tareas con el usuario -> Se utiliza el md5 para el avatar
+* Configuración frontend -> inicio y creación de rutas
+* Formulario de registro
+-------------------------------------------------------------------------------------------------------
+`CLASE 9: Proyecto con stack pern por Daniel Guerrero -> Parte 5`
+* Terminando con el backend
+  * Parte 1 -> Post de Registro           
+  * Parte 2 -> Formulario Login         
+  * Parte 3 -> Post Login y Context         
+  * Parte 4 -> Mejora de Login y Registro     
+  * Parte 5 -> Back end Errors          
+* Vamos ahora con el frontend
+  * Parte 1 -> Front end Errors         
+  * Parte 2 -> Navbar          
+  * Parte 3 -> Protected Routes         
+  * Parte 4 -> Formulario de Tareas          
+  * Parte 5 -> Listar, Componente y Eliminar tarea        
+* Continuamos ya para terminar
+  * Parte 1 -> Tareas Contexts          
+  * Parte 2 -> Editar tareas         
+  * Parte 3 -> Actualizar tareas          
+* Experiencia de usuario
+  * Parte -> 1          
+  * Parte -> 2          
+* Preparación para producción
+* Deploy con Railway y Fin del Proyecto
 
 
 
