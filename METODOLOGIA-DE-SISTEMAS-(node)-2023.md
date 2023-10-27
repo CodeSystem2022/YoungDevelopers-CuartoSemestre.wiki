@@ -8,7 +8,7 @@ En resumen es s un entorno de ejecución de un solo hilo y multiplataforma basad
 * Comenzamos con Información importante y necesaria
 -------------------------------------------------------------------------------------------------------
 `CLASE 2: Hola Mundo desde Node y algo más...`
-Vamos a continuar con Node -> ahora comenzamos con algo de código y terminal
+ Vamos a continuar con Node -> ahora comenzamos con algo de código y terminal
 * Viendo variables let y const , con ejecución en terminal
 * Terminamos con un hola mundo y añadimos buena información sobre Node
 -------------------------------------------------------------------------------------------------------
