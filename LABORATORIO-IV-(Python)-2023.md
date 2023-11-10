@@ -64,22 +64,60 @@ Es un lenguaje de programación que se utiliza para crear sitios web y software,
 * Creamos el repositorio en GitHub desde la terminal
 * Solucionamos fallas en GitHub -> Guía y enlace desde YouTube
 * Comandos a agregar en la terminal mostrados en el video de YouTube:
--Paso 1 -> ls -al ~/.ssh
--Paso 2 -> ssh-keygen -t ed25519 -C "tu_correo@mail.com"
--Paso 3 -> Enter file in which to save the key (/root/.ssh/id_ed25519):NO COLOCAR NADA SOLO ENTER
--Paso 4 -> Enter passphrase (empty for no passphrase): password
--Paso 5 -> Enter same passphrase again: password   => ingresamos de nuevo la contraseña
--Paso 6 -> The key fingerprint is: nos genera un código personal con nuestro correo
--Paso 7 -> eval `ssh-agent -s`  ingresamos este comando press enter
--Paso 8 -> ssh-add ~/.ssh/id_ed25519  ingresamos este comando press enter
--Paso 9 -> nos pide el password de nuevo => debemos ingresarlo luego enter
--Paso 10 -> cat ~/.ssh/id_ed25519.pub   ingresar ahora este comando press enter
--Paso 11 -> copy and paste en github.perfil Settings => SSH and GPG Keys 
--Paso 12 -> New SSH key
--Paso 13 -> Colocar un título
--Paso 14 -> Pegar el código que obtuvimos desde la terminal en ubuntu => create
--Paso 15 -> ahora hacemos un git push origin master o main => elegir una de las dos
+Paso 1 -> ls -al ~/.ssh
+Paso 2 -> ssh-keygen -t ed25519 -C "tu_correo@mail.com"
+Paso 3 -> Enter file in which to save the key (/root/.ssh/id_ed25519):NO COLOCAR NADA SOLO ENTER
+Paso 4 -> Enter passphrase (empty for no passphrase): password
+Paso 5 -> Enter same passphrase again: password   => ingresamos de nuevo la contraseña
+Paso 6 -> The key fingerprint is: nos genera un código personal con nuestro correo
+Paso 7 -> eval `ssh-agent -s`  ingresamos este comando press enter
+Paso 8 -> ssh-add ~/.ssh/id_ed25519  ingresamos este comando press enter
+Paso 9 -> nos pide el password de nuevo => debemos ingresarlo luego enter
+Paso 10 -> cat ~/.ssh/id_ed25519.pub   ingresar ahora este comando press enter
+Paso 11 -> copy and paste en github.perfil Settings => SSH and GPG Keys 
+Paso 12 -> New SSH key
+Paso 13 -> Colocar un título
+Paso 14 -> Pegar el código que obtuvimos desde la terminal en ubuntu => create
+Paso 15 -> ahora hacemos un git push origin master o main => elegir una de las dos
 Si elegiste master y era main va a crear la rama master o viceversa.
+-------------------------------------------------------------------------------------------------------
+`CLASE 10:  Python en Entorno Profesional -> Parte 3`
+* Configuramos el gitignore y el README.md
+* Creamos la carpeta game con el archivo main.py
+* ¿Qué es pip? -> el gestor de paquetes de python
+* Instalación global de matplotlib
+* Instalación del entorno virtual con los paquetes necesarios
+
+# Crear entorno virtual con el nombre venv
+python3 -m venv venv
+# Activar entorno virtual
+source venv/bin/activate
+# pip freeze para verificar que no ha nada instalado aún
+pip3 freeze
+# Instalar 
+Antes de instalar Pillow(se instala con matplotlib), asegúrate de haber instalado las dependencias:
+$ sudo apt-get install python-dev python-setuptools
+$ sudo apt-get install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk
+# pip freeze para verificar lo instalado solo en el entorno virtual
+pip3 freeze
+desde aquí vamos a instalar un paquete:
+pip3 install matplotlib + enter
+* Creamos los archivos de main.py y charts.py
+* Configuramos el main.py y ejecutamos
+* Ahora vamos a ver algo de Docker by Francisco Rodeles
+
+-------------------------------------------------------------------------------------------------------
+`CLASE 11:  Python en Entorno Profesional -> Parte 4`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/0e253e26-2676-4aff-bbec-945a2458bae9)
+* Descargar y pegar -> commitear y crear el entorno virtual
+* Instalamos nuevamente las dependencias 
+* Vamos a ver los archivos dentro de la carpeta app
+* Vamos a la ejecución -> análisis y errores
+* Hacemos mejoras y ajustes importantes -> probamos y ejecutamos
+Parte -> 1
+Parte -> 2
+Parte -> 3 terminamos commiteando todo
+
 
 
 
