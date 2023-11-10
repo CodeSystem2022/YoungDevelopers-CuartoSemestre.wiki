@@ -4,6 +4,7 @@ JavaScript es un lenguaje de programación de alto nivel, interpretado y orienta
 Es compatible con todos los navegadores modernos y se ejecuta del lado del cliente, lo que significa que se ejecuta en el navegador web del usuario final. Se utiliza en el desarrollo web, aplicaciones de servidor  y desarrollo de aplicaciones móviles y de escritorio.
 
 `CLASE 1: E-commerce Básico Parte 01`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/5b18618d-ad17-4df4-ba4c-8ebe733b8dd6)
 * Comenzamos con el proyecto
 * Cargamos el código html y js
 * Avanzamos con css y js
@@ -16,6 +17,7 @@ Comenzamos a ver las bases de como crear un e-commerce...
 * Avanzamos con el modal del carrito en el header -> parte 1 y 2 continúa nuestro colaborador
 -------------------------------------------------------------------------------------------------------
 `CLASE 3: E-commerce Básico Parte 03`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/24451607-74ea-4fb3-8a50-ebb6068e9e0e)
 * Avanzamos en el Body
 * Ahora vamos al Footer
 * Configuramos las cantidades de productos
@@ -36,6 +38,7 @@ Comenzamos a ver las bases de como crear un e-commerce...
   * Parte 8 -> Cuentas de prueba
 -------------------------------------------------------------------------------------------------------
 `CLASE 5: Proyecto con stack pern por Daniel Guerrero -> Parte 1`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/ec229738-248a-4595-a691-e722392b53e5)
 EL STACK ES -> PERN => PostgreSQL, Express, Node, React
 * Introducción al proyecto -> Parte 1 y 2
 *  Instalación de dependencias para producción -> npm init -y
@@ -47,6 +50,7 @@ EL STACK ES -> PERN => PostgreSQL, Express, Node, React
 * Añadiendo cosas al servidor -> Parte 1, 2 y 3
 -------------------------------------------------------------------------------------------------------
 `CLASE 6: Proyecto con stack pern por Daniel Guerrero -> Parte 2`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/bdc0d16e-5fe4-443a-b411-97ce2c396624)
 * Conexión con la base de datos
 * Comenzamos con la conexión de crearTareas -> 
   * Parte -> 1 Aseguramos que lo que viene del front o el cliente funcione...
@@ -59,6 +63,7 @@ EL STACK ES -> PERN => PostgreSQL, Express, Node, React
 * Método actualizarTarea
 -------------------------------------------------------------------------------------------------------
 `CLASE 7: Proyecto con stack pern por Daniel Guerrero -> Parte 3`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/f78d8880-7c19-400c-8629-1346fdcedbae)
 * Registro -> Archivo auth.routes.js => signup
   * Parte 1 -> Configurando signup
   * Parte 2 -> Probando y testeando
@@ -102,6 +107,7 @@ Instalar -> npm i bcrypt
 -------------------------------------------------------------------------------------------------------
 `CLASE 10:  Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1`
 (Proyectos realizados por los tutores, la carga de los archivos es opcional)
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/c2c7dbf5-b134-4455-b581-186a012e6f93)
 * Comenzamos hoy con el proyecto  de Tamara Piccini y Osman Herrera con Firebase y mucho más...
 * Introducción by Osman
 * Vite, configuración Router, Context, API y Ruta protegida by Tamara
