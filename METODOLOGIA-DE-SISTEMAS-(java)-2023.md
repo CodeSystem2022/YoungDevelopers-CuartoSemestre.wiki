@@ -3,6 +3,8 @@
 Es un lenguaje de programación diseñado para ser portátil, eficiente y versátil. Fue desarrollado por Sun Microsystems y lanzado en 1995. Es uno de los lenguajes mas utilizados en el mundo, permite ejecutarse en múltiples plataformas.  
 Se utiliza en el desarrollo de aplicaciones moviles y de escritorio, juegos, sitios web, entre otros.
 
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/112673733/38d28c8c-13de-461e-bdf2-545aa6dc865f)
+
 `CLASE 1: Aplicación Sistema Estudiantes`
 Continuamos con el proyecto del semestre anterior.
 * Método eliminar estudiante y prueba
@@ -12,17 +14,20 @@ Continuamos con el proyecto del semestre anterior.
 * Realizamos las pruebas
 -------------------------------------------------------------------------------------------------------
 `CLASE 2: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 1`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/112673733/8298c2d0-74c2-4506-8033-6b582003768d)
 * Comenzamos configurando Spring -> Parte 1 y 2
 * Abrimos el archivo en Intellij -> recuerden que se descarga comprimido en Winrar
 * Configuración de la base de datos en Spring -> Parte 1 y 2
 * Quitamos los errores y ejecutamos
 -------------------------------------------------------------------------------------------------------
 `CLASE 3: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/112673733/1fea23c4-e725-4acc-94bf-c85d04080ac7)
 * Teoría -> Creación del paquete modelo y la clase entidad Estudiante = Parte 1, 2 y 3
 * Creación del paquete repositorio y la Interface -> EstudianteRepositorio = Parte 1, 2 y 3
 * Creamos el paquete de servicio y la Interface -> IEstudianteServicio
 -------------------------------------------------------------------------------------------------------
 `CLASE 4: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/112673733/49d2c75e-d09c-4c09-98b3-ebb6947a3733)
 * Implementación de la Interface IEstudianteServicio
   * Parte 1 -> Método listarEstudiante
   * Parte 2 -> Método buscarEstudiantePorId
@@ -34,6 +39,7 @@ Continuamos con el proyecto del semestre anterior.
   * Parte 4 -> Ejecución y limpieza de consola
 -------------------------------------------------------------------------------------------------------
 `CLASE 5: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 4`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/112673733/a6e4f7b4-1664-4cf7-b058-8cdf12d11bb1)
 * Orientación hacía la buena configuración
 * Aplicación en las teorías
 * Teoría y menú
@@ -109,5 +115,26 @@ Hoy terminamos el proyecto de Tienda de Libros -> Modificar Libro carga de regis
 * Explicación del archivo porm.xml
 * Explicación del archivo application.yml con variables de entorno
 * Explicación Patrones de Diseño utilizados
-
 * Explicación del Repository
+
+-------------------------------------------------------------------------------------------------------
+`CLASE 12: Proyecto Matías Carballo Parte 2`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/112673733/be4c9a64-a85f-41a9-a3e9-c640f2c17ef2)
+* Explicación Service
+* Explicación Controller
+* Explicación Exceptions
+* Explicación Cors
+* Explicación Open Api
+* Explicación Postman
+
+-------------------------------------------------------------------------------------------------------
+`CLASE 13: Proyecto Matías Carballo Parte 3`
+* Explicación del HTML y CSS
+* Aclaración de error en CloudFlare y SweetAlert
+* Explicación del path y el sendTask
+* Explicación del getTask, el checkTask y deleteTask
+* Explicación del checkComplete
+* Explicación dateElement y deletelco
+* Explicación addTask
+* Explicación de displayTasks
+* Explicación date, script.js y muestra final del proyecto
