@@ -21,6 +21,7 @@ Es un lenguaje de programación que se utiliza para crear sitios web y software,
 -------------------------------------------------------------------------------------------------------
 `CLASE 3: Profundizando con Sistemas Numéricos y String-> Parte 2`
 * Tipo NaN (Not a Number)
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/cefa0a4e-0d59-4ab8-b848-f1d503e79da8)
 * Tipo Bool 
   * Parte 1 -> Trabajamos con el constructor bool()
   * Parte 2 -> Utilizamos el tipo str (String)
@@ -33,6 +34,7 @@ Es un lenguaje de programación que se utiliza para crear sitios web y software,
   * Parte 2 -> Consulta con el módulo math
 -------------------------------------------------------------------------------------------------------
 `CLASE 5: Profundizando en String`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/cebdf3c8-521d-441d-83ba-231472fb8154)
 * Documentación -> doc string
 * Dunder doc (__doc__) -> parte 1 y 2
 * String inmutables
@@ -40,6 +42,7 @@ Es un lenguaje de programación que se utiliza para crear sitios web y software,
 * Método split cadena a lista -> Parte 1 y 2
 -------------------------------------------------------------------------------------------------------
 `CLASE 6: Profundizando en String -> Parte 2`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/2406e1d0-809a-4921-9df2-8e7a56109505)
 * Parámetro posicional de tipo String
 * Avanzamos desde una tupla
 * Uso del método format() -> utilizamos place holder 
@@ -47,10 +50,12 @@ Es un lenguaje de programación que se utiliza para crear sitios web y software,
 * Uso del método print() para dar formato en la salida
 -------------------------------------------------------------------------------------------------------
 `CLASE 7: Proyecto en Python -> será para analizar el código`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/9615e77f-0928-4e2b-b189-099aa646f508)
 * Proyecto en Python by Virginia Castellano -> Presentación
 * Abriendo un poco el código y explicando lo que sucede
 -------------------------------------------------------------------------------------------------------
 `CLASE 8: Python en Entorno Profesional -> Parte 1`
+![image](https://github.com/CodeSystem2022/YoungDevelopers-CuartoSemestre/assets/113066266/317af85f-b7b2-4ddc-a858-75f782243369)
 * Vamos a entrar en los diferentes enlaces -> leer la información e installar
 * Introducción a WSL -> lectura y guía de instalación subsistema windows
 * Instalación de programas y pasos a seguir.
