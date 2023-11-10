@@ -99,5 +99,23 @@ Instalar -> npm i bcrypt
 * Preparación para producción
 * Deploy con Railway y Fin del Proyecto
 
+-------------------------------------------------------------------------------------------------------
+`CLASE 10:  Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1`
+(Proyectos realizados por los tutores, la carga de los archivos es opcional)
+* Comenzamos hoy con el proyecto  de Tamara Piccini y Osman Herrera con Firebase y mucho más...
+* Introducción by Osman
+* Vite, configuración Router, Context, API y Ruta protegida by Tamara
+* Auth con Email y Contraseña -> Login & Register by Tamara
+
+-------------------------------------------------------------------------------------------------------
+`CLASE 11:  Proyecto con Firebase by Tamara Paccini y Osman Herrera -> Parte 2
+Terminamos el semestre y la tecnicatura con este proyecto excelente de Tamara y Osman:
+* React Hook Form
+* Refactorización
+* Tailwind
+* Firestore- Leer, Filtrar y Agregar Documentos
+* Reutilización de componentes, redireccionamiento de rutas
+* Reglas de Seguridad
+* Deploy
 
 
