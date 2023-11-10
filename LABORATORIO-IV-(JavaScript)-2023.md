@@ -114,7 +114,7 @@ Instalar -> npm i bcrypt
 * Auth con Email y Contraseña -> Login & Register by Tamara
 
 -------------------------------------------------------------------------------------------------------
-`CLASE 11:  Proyecto con Firebase by Tamara Paccini y Osman Herrera -> Parte 2
+`CLASE 11:  Proyecto con Firebase by Tamara Paccini y Osman Herrera -> Parte 2`
 Terminamos el semestre y la tecnicatura con este proyecto excelente de Tamara y Osman:
 * React Hook Form
 * Refactorización
